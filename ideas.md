@@ -258,3 +258,23 @@ Program" (tabcut.com/blog/post/i-found-the-perfect-niche-for-tiktok-creativity-p
   from the ball's previous position (polygon membership pushed balls in the open top out through the wall). Wear-based eliminations cluster
   at the end; a thin top floor + thicker lower floors spreads the falls, and the landing test must also catch balls pushed into a floor by a
   collision (they fell through solid tiles).
+
+## 2026-11-29 (evening run) — numbers + research
+Sources: Metricool analytics (brand 8158935); Bloxy Marble Racing update log (devforum.roblox.com/t/bloxy-marble-racing-update-log/3892898);
+Marble Music Race devlog #1 (code-artist.itch.io/marble-music-race/devlog/967128/-devlog-1-welcome-to-marble-music-race-);
+Jelle's Marble Runs wiki "Marble League Showdown 2024 Event 3: Short-track" (jellesmarbleruns.fandom.com/wiki/Marble_League_Showdown_2024_Event_3:_Short-track);
+BallEngine on Product Hunt (producthunt.com/products/fun-circle-games).
+- BREAKOUT: Glass Bridges (11-28 am, marble race + glass that carries one marble fewer than are racing) = IG 24,091 views / 226 likes / 10 saves,
+  avg watch 35.7 s, skip 21.1% — 4x our previous best reach and the best watch time + lowest skip ever. Multiplier Rain (same day pm) 2,469 / 14.1 s.
+  Lift Laps keeps growing (7,348) and Knockout Duels 4,213 / 25.4 s. → marble race + a visible "will the glass hold?" rule is our strongest formula.
+  YouTube still only reports up to 11-25 pm; TikTok still 0 views on every post (the connection/account needs a look).
+- Inverted stakes are a cheap, readable twist on a known format ("Last Marble Wins" last week; mission rules like "pass the gates in order" in
+  Bloxy Marble Racing): → 11-30 am "Don't Be First": every glass hatch drops the FIRST marble into a one-marble pocket where it plugs the hole and
+  becomes the road for everyone behind; the leader wears a red ring, so every overtake is bad news.
+- Racing games reward drafting (2+ s behind another racer = boost) and stack small sound cues per item; Marble Music Race lets the LEADER's music take
+  over the soundscape → idea for later: the race leader's colour decides the lead instrument (switches on overtakes, snapped to the bar).
+- Short-track format: a timed rotating field, rank by laps, heats → semis → final with marbles shown as "OUT" → idea: a 30-second lap sprint per heat.
+- Learned while building: a plug that sits even 4 px below the road line is a dip a slow marble can never leave on a 7° ramp — the plug's top must be
+  1–3 px ABOVE the line (tiny hump). Hills must START on a crest (cos²), otherwise the entry point is a valley against the wall.
+  Erosion (pm): pegs that wear with every hit turn a Galton board into a canyon — big pegs (r 11) made the board clog (nothing landed for 8 s);
+  r 8 → 3 and stronger gravity keep the flow lively, and smaller pegs spread the wear into a widening V instead of a single zipper.
