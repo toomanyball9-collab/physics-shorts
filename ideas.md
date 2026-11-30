@@ -278,3 +278,26 @@ BallEngine on Product Hunt (producthunt.com/products/fun-circle-games).
   1–3 px ABOVE the line (tiny hump). Hills must START on a crest (cos²), otherwise the entry point is a valley against the wall.
   Erosion (pm): pegs that wear with every hit turn a Galton board into a canyon — big pegs (r 11) made the board clog (nothing landed for 8 s);
   r 8 → 3 and stronger gravity keep the flow lively, and smaller pegs spread the wear into a widening V instead of a single zipper.
+
+## 2026-11-30 (evening run) — numbers + research
+Sources: Metricool analytics (brand 8158935); WaveSpeed marble race simulator (wavespeed.ai/free-tools/marble-race-simulator);
+"100 Countries Marble Elimination" production plan (secure-show.pages.dev/d/doc_mnmabhcl_c4a8a1bf); Ball Chaos – Visual Playground
+(apps.apple.com/us/app/ball-chaos-visual-playground/id6479562631); Jelle's Marble Runs store (jellesmarbleruns.com).
+- Numbers (IG): Glass Bridges keeps growing (30,080 views / 302 likes / 15 saves, 36.1 s avg, 21.2% skip). Tipping Cups (chain-reaction, 11-29 am)
+  = 6,456 views / 50 likes, 25.9 s avg, 22.5% skip → 2nd-best skip ever: gravity machines with a visible "will it hold / tip?" rule hold people
+  like marble races do. Last Bounce 2,596 / 16.1 s, Multiplier Rain 2,492 / 14.1 s. YouTube: Glass Floors 1,245, Glass Bridges 1,147,
+  Lift Laps 1,072, Tipping Cups 1,027; Duels / Hot Potato / Feast stalled at ~300. TikTok: still 0 views on every post.
+  Marble-race is at 4 of the last 14 → rests until 12-02. → 12-01 am = chain-reaction variation, pm = new family.
+- Marble tools sell "a winner every time" + seed replay + "end when the winner or top 3 finish"; the elimination plan stages a 100 → 1 field
+  through themed legs with a 0.25x slow-motion replay of the final 2 s and "comment your country" → idea for a later marble race: slow-mo
+  replay of the photo finish in the tail (it also loops back).
+- Ball-sandbox app reviews ask for escapes with particles on exit and layers that delete with a sound; the app's own headline modes are
+  "Square Race", "Music Square", "League" → league / season framing keeps coming up (relegation after each event in Marble League).
+- Our own twists today: champagne-tower OVERFLOW (a pyramid of glasses, each full glass pours over its rim into the two below; middle fills
+  first, edge glasses last → "which glass fills last?") and a SOFT-BODY family: a rubber balloon on a tap that stretches thinner and redder
+  under the weight until it rips (every change has a visible cause: weight → stretch → tear).
+- Learned while building: granular overflow needs short, almost vertical spout lips (sloped chutes launched balls past the glass below and
+  bridged the gap between neighbours); edge spouts need a stop tab. For the balloon, light explicit springs + positional ball contacts
+  inflated the membrane until it exploded — heavy-inertia / light-weight nodes, per-node averaged contact pushes and a "tap pressure" push in
+  the neck (otherwise balls back up out of the nozzle) make a stable rubber that stretches with load. A spawn guard at the dropper mouth
+  stops balls being spawned into each other (they shot up off-screen).
