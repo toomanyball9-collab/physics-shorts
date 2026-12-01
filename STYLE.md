@@ -65,6 +65,7 @@ Families (use the family name in concepts.md):
 - trails: balls leave fading light trails that paint spirals / spectrum art
 - spawner-plays-melody: every bounce plays the next note of an ORIGINAL melody, speeding up as balls multiply
 - newtons-cradle / chain reactions: dominoes of balls, cascades, sand-like ball piles
+- wheel: overbalanced bucket wheels (balls = water) whose torque comes from the load; cascades into a basin (Ball Mill 12-02)
 ## Seasonal themes — ONLY on the exact day (check the PUBLISH date, KST)
 A theme is a layer on top of any concept family: ball skin (`neon.SkinSprites(..., skin=...)`), palette, music mood, plus a matching hashtag/caption line. Physics stays the same. Apply it ONLY when the publish date IS the day itself — never the days before or after, and no season-long themes. For movable dates, verify the exact date for that year with a quick web search.
 | Day | Theme | Skin(s) | Palette / music |
