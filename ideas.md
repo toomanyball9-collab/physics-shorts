@@ -301,3 +301,25 @@ Sources: Metricool analytics (brand 8158935); WaveSpeed marble race simulator (w
   inflated the membrane until it exploded — heavy-inertia / light-weight nodes, per-node averaged contact pushes and a "tap pressure" push in
   the neck (otherwise balls back up out of the nozzle) make a stable rubber that stretches with load. A spawn guard at the dropper mouth
   stops balls being spawned into each other (they shot up off-screen).
+
+## 2026-12-01 (evening run) — numbers + research
+Sources: Metricool analytics (brand 8158935); Matthias Wandel "Marble elevating wheel" (sentex.ca/~mwandel/marbles/wheel.html);
+Ball Chaos – Visual Playground (apps.apple.com/us/app/ball-chaos-visual-playground/id6479562631); Jelle's Marble Runs "About the Series"
+(jellesmarbleruns.com/?p=31).
+- Numbers (IG): Don't Be First (inverted marble race, 11-30 am) = 5,303 views / 64 likes / 5 saves, avg watch 30.5 s — 2nd-best watch time
+  ever after Glass Bridges (36.1 s, now 30.5k views). Erosion (plinko, 11-30 pm) 2,477 views / 13.0 s but a low 28.4% skip → the opener hooks,
+  the calm Galton middle loses people. Tipping Cups keeps climbing (7,425 / 26.2 s). Marble races with a visible glass rule hold 3 of our
+  top 4 watch times. YouTube still only reports up to 11-28 pm; TikTok still 0 views on every post.
+- Real marble machines lift marbles with WHEELS: two gear-linked wheels stacked so gravity carries marbles from the top of one into the
+  next; throughput peaks around 25–30 rpm and above that centrifugal force stops marbles leaving. → 12-02 am Ball Mill (new "wheel" family):
+  two overbalanced bucket wheels in a cascade — weight on one side = torque, heavier = faster; the lower wheel starts the moment the first
+  spill lands in it; strata fill a basin with trapdoors.
+- League formats keep the field shrinking by rule (Marble Survival drops one team per round, Marble League relegation), and sandbox users
+  ask for layers that delete with a sound. → 12-02 pm Collapse Bridges: the LEADER decides — when it rolls off a bridge the bridge
+  collapses from the back; glass thickness shows how long each bridge holds, and it gets thinner every bridge.
+- Learned while building: a single collapse rule gives a window of (hold time + bridge length / speed), but the start funnel spreads the
+  pack ~1.5 s by the first bridge, so a uniform rule wiped out 5 marbles at once. Graduated glass (holds 1.6 s → 0.15 s, drawn as
+  thickness) spreads the outs over the race, and the last bridge must be the thinnest so the duel is decided right at the finish line.
+  Wheels: the lower wheel has to sit with its descending side right under the upper wheel's spill point (first try it missed and never
+  turned); stray balls batted off the bucket tips need side rails into the basin; a frictionless pile levels out like a fluid, so
+  "completely packed" is measured as every column of the basin reaching the dashed line.
