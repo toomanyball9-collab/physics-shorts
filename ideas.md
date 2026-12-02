@@ -323,3 +323,22 @@ Ball Chaos – Visual Playground (apps.apple.com/us/app/ball-chaos-visual-playgr
   Wheels: the lower wheel has to sit with its descending side right under the upper wheel's spill point (first try it missed and never
   turned); stray balls batted off the bucket tips need side rails into the basin; a frictionless pile levels out like a fluid, so
   "completely packed" is measured as every column of the basin reaching the dashed line.
+
+## 2026-12-02 (evening run) — numbers + research
+Sources: Metricool analytics (brand 8158935); UPI "Marble Tsunami machine features 11,000 rolling marbles"
+(upi.com/Odd_News/2015/06/02/Mesmerizing-Marble-Tsunami-machine-features-11000-rolling-marbles/6411433255456/);
+Anijam "YouTube Shorts Trends 2026" (anijam.ai/blog/youtube-shorts-trends/); BallEngine shorts generator
+(funcirclegames.pages.dev/youtube-shorts-generator).
+- Numbers (IG): Glass Bridges 30,763 views / 307 likes (36.1 s avg) still leads; Lift Laps 8,384, Tipping Cups 7,505 (26.1 s, 22.5% skip),
+  Don't Be First 6,200 / 72 likes / 7 saves (30.9 s). Overflow Tower (12-01 am) 2,552 / 18.8 s; Ball Balloon (12-01 pm, soft-body) is the
+  weakest start in two weeks: 1,302 views, 7.2 s avg, 43.9% skip → a slow, single-object stretch with no "who/which" question loses people
+  in the first seconds. YouTube reports up to 11-30 am (all ~1,000 views, avg 14–22 s). TikTok still 0 views on every post.
+- Big real marble machines sell on SCALE + a mix of mechanisms in one build (tip-overs, seesaws, levers, funnels) and on the sound of
+  marbles on bells/woodblocks → 12-03 am Spring Scales: hanging spring scales whose hook sinks toward a fixed pin (the gap is a live
+  gauge), trapdoors release on contact, heavy dumps overshoot the next spring → early chain trips.
+- "Transformation endings" (establish a look, reveal on a beat) and "hook in the first 2–3 s" keep coming up; BallEngine's modes all
+  promise an end state in the title ("until the final form", "down to one winner"). Our preload trick (machine mid-cycle at t = 0, first
+  chain inside 4 s) is the hook; the title must name the end state.
+- New physics domain → 12-03 pm Gas Piston ("pressure" family): a free piston floats on a gas of neon balls; each injected ball raises it
+  (ideal gas, height ~ N at constant pressure), a live gauge measures the hits; once the lid stops the piston the gauge climbs into the red
+  and the lid blows. Educational angle ("this is how pressure works") is untested for us — watch saves/shares.
