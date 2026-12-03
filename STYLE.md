@@ -67,6 +67,7 @@ Families (use the family name in concepts.md):
 - newtons-cradle / chain reactions: dominoes of balls, cascades, sand-like ball piles
 - wheel: overbalanced bucket wheels (balls = water) whose torque comes from the load; cascades into a basin (Ball Mill 12-02)
 - pressure: kinetic-gas balls push a free piston (ideal gas law); lid stops it, pressure gauge into the red, lid blows (Gas Piston 12-03)
+- binary-counter: stacked flip-flop paddles count balls in binary (every 2nd ball goes one level down); lamps = bits; the overflow ball cascades through every paddle and trips the payoff (Binary Counter 12-04)
 ## Seasonal themes — ONLY on the exact day (check the PUBLISH date, KST)
 A theme is a layer on top of any concept family: ball skin (`neon.SkinSprites(..., skin=...)`), palette, music mood, plus a matching hashtag/caption line. Physics stays the same. Apply it ONLY when the publish date IS the day itself — never the days before or after, and no season-long themes. For movable dates, verify the exact date for that year with a quick web search.
 | Day | Theme | Skin(s) | Palette / music |

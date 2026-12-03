@@ -342,3 +342,28 @@ Anijam "YouTube Shorts Trends 2026" (anijam.ai/blog/youtube-shorts-trends/); Bal
 - New physics domain → 12-03 pm Gas Piston ("pressure" family): a free piston floats on a gas of neon balls; each injected ball raises it
   (ideal gas, height ~ N at constant pressure), a live gauge measures the hits; once the lid stops the piston the gauge climbs into the red
   and the lid blows. Educational angle ("this is how pressure works") is untested for us — watch saves/shares.
+
+## 2026-12-03 (evening run) — numbers + research
+Sources: Metricool analytics (brand 8158935); Jelle's Marble Runs wiki "Marble League 2023 Event 13: Elimination Race"
+(jellesmarbleruns.fandom.com/wiki/Marble_League_2023_Event_13:_Elimination_Race); Matthias Wandel "Binary marble adding machine"
+(woodgears.ca/marbleadd/build.html, woodgears.ca/marbleadd/index.html); Make: "Math Monday: Marbinary Counter"
+(makezine.com/2017/09/25/math-monday-marbinary-counter); CMU 16-223 "Marble Lift" exercise
+(courses.ideate.cmu.edu/16-223/f2023/text/exercises/marbles/marble-lift/marble-lift.html).
+- Numbers (IG, ~1 day): Collapse Bridges (marble-race, 12-02 pm) 3,185 views / 35 likes, avg watch 27.3 s — marble races with a visible
+  physical threat keep the best watch times (Glass Bridges 36.1 s / 30.9k views, Don't Be First 31.0 s). Ball Mill (wheel, 12-02 am) has the
+  lowest skip of the new families (26.2%, 3,053 views) but only 15.3 s avg. Ball Balloon stays the weakest (1,360 / 7.2 s). YouTube now
+  reports up to 12-01 am and new posts sit lower (Overflow Tower 507, Erosion 432 vs ~1,000 before). TikTok still 0 views on every post.
+- Elimination races cut the slowest marble each round by a rule; our twist makes the rule PHYSICAL and visible behind the pack: a giant molten
+  boulder rolls down the same course and crushes whoever it catches (12-04 am Boulder Run). No legend needed — the threat explains itself
+  in the first 3 s, and the gap to the boulder is a live tension meter.
+- Binary marble adders/counters: every bit is a rocker — a marble on a 0 flips it to 1 and leaves, a marble on a 1 flips it back to 0 and
+  carries to the next bit; the Marbinary counter overflows on the 16th marble with a cascade. → 12-04 pm Binary Counter (new "binary-counter"
+  family): 7 flip-flop paddles, lamps = the count in binary, ball 128 cascades through every paddle and trips the tray latch. Built-in comment
+  hook: "how many balls to reach the bottom?" (128). Lift mechanisms for later machines: side/edge-entry wheels, Archimedes screw, ball pump,
+  centrifugal impeller.
+- Learned while building: rolling speed doesn't depend on size, so a heavy chaser only gains where the marbles lose time — it must SMASH the
+  pegs/bumpers/spinners they bounce around; clamping the boulder at the side wall without a bounce pinned it there and cost ~2 s per ramp.
+  A one-marble pocket at the finish needs a glass hatch that springs shut when the winner lands (a plug sitting below the road stalled the
+  followers in the dip). For the counter, a kinematic flip-flop paddle (flips when the rider rolls off its low end) handles 3.3 balls/s;
+  a tipping bucket needs the ball to settle (~0.6 s per cycle). Colouring each ball by the deepest level it reached turns the tray into a
+  binary histogram (half cyan, a quarter blue, ...).
