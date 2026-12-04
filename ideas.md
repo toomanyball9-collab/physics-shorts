@@ -367,3 +367,25 @@ Sources: Metricool analytics (brand 8158935); Jelle's Marble Runs wiki "Marble L
   followers in the dip). For the counter, a kinematic flip-flop paddle (flips when the rider rolls off its low end) handles 3.3 balls/s;
   a tipping bucket needs the ball to settle (~0.6 s per cycle). Colouring each ball by the deepest level it reached turns the tray into a
   binary histogram (half cyan, a quarter blue, ...).
+
+## 2026-12-04 (evening run) — numbers + research
+Sources: Metricool analytics (brand 8158935); BallEngine Escape Mode help (funcirclegames.pages.dev/help/simulation-modes/escape-mode);
+Pica Ciamarra et al. "Granular segregation under vertical tapping" (arxiv.org/abs/cond-mat/0601284).
+- NEW RECORD: Spring Scales (chain-reaction, 12-03 am) = IG 52,999 views / 369 likes / 14 saves, avg watch 27.2 s, skip 19.9% (lowest ever),
+  beating Glass Bridges (31.2k). Our top three are now all "will it hold / when does it release?" machines or races with a visible gauge:
+  hook→pin gap (Spring Scales), pips on the glass (Glass Bridges), counterweight vs cup (Tipping Cups 7.6k). Gas Piston (12-03 pm, zero-g gas)
+  is the weakest post ever: 483 views, 6.9 s, 50.9% skip → zero-gravity + no "who/when" question loses people in the first 3 s.
+  YouTube: Spring Scales 1,007 / 24 s avg, Collapse Bridges 587 / 24 s. TikTok still 0 views on every post.
+  → 12-05 am Counterweight Lifts (chain-reaction variation, 4th of 14): Atwood-machine lift cages; each counterweight is a glass block that fills
+  with light as the load approaches its weight (the gauge), full → the cage plunges, the buffers trip the doors, the empty cage is hauled back up.
+- Escape tools add sound/visual escalation per stage: the ring-break sound changes as a % of rings is gone ("progressive break stages"),
+  "stop rotation on hit" freezes the gaps where viewers last saw them, time-trial bonuses shrink per ring. → for chain machines: louder /
+  higher trip sounds the deeper the stage (done in Counterweight Lifts); keep for a future escape variation.
+- Tapping a mixture of big and small grains sorts them by size — big grains rise (Brazil-nut effect) or sink (reverse) depending on tap
+  amplitude, frequency and friction. → 12-05 pm Brazil Nut Race (new "brazil-nut" family): six big neon orbs buried under bead layers, a
+  hammer taps the jar on every beat, first orb all the way out on top wins. Built-in comment hook: "why do the big ones rise?"
+- Learned while building: an Atwood machine with a 1-ball excess crawls (a = excess·g / total mass: 6 s to travel for the 76-ball cage);
+  static bearing friction (holds until the load passes the counterweight, kinetic friction 4x lower) turns it into a decisive plunge and keeps
+  the gauge honest. Brazil nut in the position solver needs mass-weighted contacts + a little wall friction (beads dragged down at the walls
+  → convection rolls → orbs ride up the middle and get pulled down at the walls = overtakes); the rise rate is very sensitive to the tap
+  (14 px → 18 px jump ≈ 3x faster), heights jitter by ±100 px per tap → smooth them over 0.8 s and judge the finish only between taps.
