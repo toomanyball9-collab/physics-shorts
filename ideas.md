@@ -389,3 +389,27 @@ Pica Ciamarra et al. "Granular segregation under vertical tapping" (arxiv.org/ab
   the gauge honest. Brazil nut in the position solver needs mass-weighted contacts + a little wall friction (beads dragged down at the walls
   → convection rolls → orbs ride up the middle and get pulled down at the walls = overtakes); the rise rate is very sensitive to the tap
   (14 px → 18 px jump ≈ 3x faster), heights jitter by ±100 px per tap → smooth them over 0.8 s and judge the finish only between taps.
+
+## 2026-12-05 (evening run) — numbers + research
+Sources: Metricool analytics (brand 8158935); Jelle's Marble Runs wiki "Marble Survival 100"
+(jellesmarbleruns.fandom.com/wiki/Marble_Survival_100); Inverse "coin pusher machine YouTube videos"
+(inverse.com/input/culture/coin-pusher-machine-youtube-videos-fakes-scams); Bustle "bottle rolling videos — psychology"
+(bustle.com/life/bottle-rolling-videos-tiktok-psychology-asmr); Hackaday "3D printed marble run features neat elevator linkage"
+(hackaday.com/2022/09/21/a-3d-printed-marble-run-features-neat-elevator-linkage).
+- Numbers (IG): Spring Scales kept growing to 75,493 views / 616 likes / 28 saves (28.1 s avg, 19.8% skip) — the biggest post by 2.4x.
+  Boulder Run (marble-race + physical threat) 3,052 views but 28.2 s avg and 4 comments (most comments of the week); Binary Counter 2,447 /
+  15.8 s; Gas Piston stays the weakest (583, 7.7 s). Pattern holds: gravity + a visible threat or gauge + "who/when" question = watch time;
+  zero-g / slow single-object reveals lose people in 3 s. YouTube analytics still frozen at 12-02 am; TikTok still 0 on every post.
+- Survival formats keep the field shrinking by a RULE each round (Marble Survival 100: bottom marbles cut every block, last one standing
+  wins after 100 races). Our twist makes the cut physical and visible: swinging WRECKING BALLS hang over the ramps; touch one = smashed.
+  → 12-06 am Wrecking Balls (marble-race variation): 14 pendulums, chains get shorter/bobs bigger and lower down the course (escalation
+  you can see), giant one on the last ramp. Pendulum period comes from the chain length (T = 2π√(L/g)).
+- "Will it break / will it fall" clips hold attention through uncertainty about WHEN + a promised transformation (Bustle/ASMR University);
+  coin-pusher videos live on the teetering prize at the ledge. → 12-06 pm Jackpot Pusher (new "pusher" family): neon coin pusher, the
+  gold jackpot creeps to the edge with every stroke; a dashed gauge shows the gap; it tips, lands on the loaded win-bin floor, floor gives way.
+- Learned while building: pendulum lethality is set by how far the bob dips into the marbles' lane — a 2 px change in bottom clearance
+  swings it from "kills 5 at the first one" to "never hits"; graduated clearance (later bobs swing lower) + seed search gave 7 outs spread
+  over the race. For the pusher, frictionless balls flow like water (pile slumps back into the gap and every stroke shoves everything);
+  pair contact friction (damp tangential sliding of touching balls) gives real heaps with slopes, and a static-friction grip on the heavy
+  jackpot (it only slides when the shove beats its grip) turns its run to the edge into a slow, accelerating creep. Tip timing is very
+  sensitive (grip 0.20 vs 0.22 → tip at 49 s vs never), so search seeds at a fixed grip.
