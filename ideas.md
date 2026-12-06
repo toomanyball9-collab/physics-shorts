@@ -413,3 +413,22 @@ Sources: Metricool analytics (brand 8158935); Jelle's Marble Runs wiki "Marble S
   pair contact friction (damp tangential sliding of touching balls) gives real heaps with slopes, and a static-friction grip on the heavy
   jackpot (it only slides when the shove beats its grip) turns its run to the edge into a slow, accelerating creep. Tip timing is very
   sensitive (grip 0.20 vs 0.22 → tip at 49 s vs never), so search seeds at a fixed grip.
+
+## 2026-12-06 (evening run) — numbers + research
+Sources: Metricool analytics (brand 8158935); vidIQ channel stats for @satisfyingshortly (vidiq.com/youtube-stats/channel/@satisfyingshortly/videos/index.md);
+Construct "Realistic pinball physics with demo" (construct.net/en/tutorials/realistic-pinball-physics-demo-1218); Three.js forum "Neon Gutter – single-file 3D pinball
+with hand-written physics" (discourse.threejs.org/t/neon-gutter-single-file-3d-pinball-with-hand-written-physics/93181); Glowforge "Glass marble balance machine"
+(community.glowforge.com/t/glass-marble-balance-machine/44015).
+- Numbers (IG): Spring Scales still climbing (82,661 views / 694 likes / 36 saves, 19.6% skip). Counterweight Lifts (chain-reaction variation) 3,131 / 32 likes /
+  4 saves, 23.4 s avg, 27.5% skip — solid, but nowhere near Spring Scales → the mechanism family holds people, the record was partly luck. Brazil Nut Race
+  (zero-ish motion, a bed of beads) is the 2nd-weakest ever: 1,512 views, 8.2 s, 50.6% skip — confirms: "slow reveal" openers lose people in 3 s. Boulder Run
+  28.7 s avg + 4 comments. YouTube (up to 12-04 am): Boulder Run 1,021 / 28 s avg (best YT watch time), Gas Piston 822. TikTok still 0 views on every post.
+- A big satisfying channel (median 142k views/short, top 16.7M) titles every short with a NUMBER + a definite end state and no questions/emojis: "Four long
+  tables slide in until the hole is gone", "Eight tables flip into the hole and fit perfectly". → test a calmer, number-led title on one network
+  ("3 scales, 1 basin: the balls tip every balance until the last one gives way") instead of always a question.
+- Pinball sims are popular as hand-written-physics demos (neon look, flippers as hinged paddles; walls/bumpers with elasticity ≥ 1 so the ball leaves them
+  fast). → 12-07 pm "Flipper Survival" (new pinball family): flippers fire on every BEAT by themselves (the music plays the game), pop bumpers kick,
+  8 balls, drain = out, last ball on the table wins. Built-in "pick a colour" hook, gravity, a threat you can see (the drain gap).
+- Balance toys (marbles tipping a balance that releases them) are an evergreen maker build. → 12-07 am "Steelyard Cascade" (chain-reaction variation,
+  4th of 14): unequal-arm balances (short arm + big glass weight vs long arm + ball pan) in a zigzag; the beam itself is the gauge (rises from its stop
+  as the load nears the weight's torque), pan touches a pin → trapdoor → next, bigger balance.
