@@ -432,3 +432,30 @@ with hand-written physics" (discourse.threejs.org/t/neon-gutter-single-file-3d-p
 - Balance toys (marbles tipping a balance that releases them) are an evergreen maker build. → 12-07 am "Steelyard Cascade" (chain-reaction variation,
   4th of 14): unequal-arm balances (short arm + big glass weight vs long arm + ball pan) in a zigzag; the beam itself is the gauge (rises from its stop
   as the load nears the weight's torque), pan touches a pin → trapdoor → next, bigger balance.
+
+## 2026-12-07 (evening run) — numbers + research
+Sources: Metricool analytics (brand 8158935); vidIQ channel stats for @satisfyingphysicssimulation
+(vidiq.com/youtube-stats/channel/@satisfyingphysicssimulation/videos/); Jelle's Marble Runs wiki "Marble League Showdown 2024 Event 3: Short-track"
+(jellesmarbleruns.fandom.com/wiki/Marble_League_Showdown_2024_Event_3:_Short-track); FluxNote "Viral physics Shorts ideas 2026"
+(fluxnote.io/guides/viral-physics-youtube-shorts-ideas-2026).
+- Numbers (IG): Wrecking Balls (marble-race, 12-06 am) = 2,219 views but 34.8 s avg watch and 22.7% skip — the best watch time since Glass Bridges
+  (36.1 s), even with a 24 s two-marble duel in the middle → a long duel is fine when the threat keeps moving in view. Jackpot Pusher (12-06 pm)
+  1,996 / 16.1 s / 30.5% (a single object creeping = middling). Spring Scales keeps climbing (89.8k / 780 likes / 42 saves). YouTube analytics still
+  frozen at 12-04 am; TikTok still 0 views on every post.
+- A mid-size physics-sim channel (13.2K subs, 36M views, median ~48k views on its last 48 uploads) wins with "Multiplying balls inside a [object]
+  (Wait for the mosaic wave!)" (533k) and "1 Bounce = 2 Balls: How fast can they fill the [object]?" (342k) — the title names the payoff in a
+  "(Wait for …!)" suffix, and "You asked for…/Request:" episodes turn comments into the next video. → name the payoff in brackets in one title
+  per day; reply to idea comments with "You asked for it" videos later.
+- Music as the hazard: yesterday's flippers fired on every beat; today the threat itself is the rhythm → 12-08 am "Beat Press" (marble-race
+  variation): glass hydraulic presses slam onto the ramps ON THE BEAT (once a bar early, every 2 beats later), the face glows during the beat
+  before the slam (you see it coming), a lowered press is a wall that makes the pack queue and then rush. Every slam is a thump on the beat.
+- Marble League short-track: a lap count can beat a faster time (9 laps in 28.9 s beats 8 laps in 27.2 s) → future lap-race twist where the
+  clock, not the finish line, ends the race.
+- 12-08 pm "Glass Bottoms" (plinko rotation): every Galton tube has its own glass floor whose thickness = how many balls it can carry; heavy stacks
+  shatter their floor and drop into one basin; the basin fills (balls roll down the heap) until packed and gives way. Comment hook: "which tube
+  breaks last?". Opening hook: the middle tube starts loaded to its limit (glass pulsing red) and breaks at ~6 s.
+- Learned while building: a press that blocks the road is far more lethal than one you can roll under, because blocked marbles restart from rest
+  (period 1 beat = impassable, 2 beats at 96 bpm ≈ 30% kill chance per marble at 60 px half-width); once a bar + narrow faces early and
+  every 2 beats late spread 7 outs over the race. The Galton distribution with real ball collisions is much wider than the binomial (edge tubes
+  get 3–4x more), so per-tube glass strength must be tuned from measured entry times, and physics-side randomness after the board needs its own
+  RNG so floor breaks don't change the board.
