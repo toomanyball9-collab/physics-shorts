@@ -459,3 +459,25 @@ Sources: Metricool analytics (brand 8158935); vidIQ channel stats for @satisfyin
   every 2 beats late spread 7 outs over the race. The Galton distribution with real ball collisions is much wider than the binomial (edge tubes
   get 3–4x more), so per-tube glass strength must be tuned from measured entry times, and physics-side randomness after the board needs its own
   RNG so floor breaks don't change the board.
+
+## 2026-12-08 (evening run) — numbers + research
+Sources: Metricool analytics (brand 8158935); OutlierKit channel analysis of SimCurious (outlierkit.com/channel/simcurious4k);
+KSL "This ain't your childhood marble run" (ksl.com/article/46395098/have-you-seen-this-this-aint-your-childhood-marble-run);
+vidIQ channel stats for @satisfyingphysicssimulation (vidiq.com/youtube-stats/channel/@satisfyingphysicssimulation/videos/).
+- Numbers (IG): Spring Scales keeps climbing (96,690 views / 885 likes / 49 saves, 19.3% skip). Wrecking Balls holds the best watch time of the
+  week (34.4 s avg, 23.1% skip); Steelyard Cascade (chain-reaction, 4th variation) 2,451 / 21.5 s — the balance machines are fading but still
+  above the new-family average. Flipper Survival (pinball, 12-07 pm) had the worst first day ever: 190 views, 6.2 s, 64.5% skip → an 8-ball
+  pinball table with no build-up/fill reads as noise in the first 3 s. YouTube: Steelyard 797 views but 16 likes (best YT like rate).
+  TikTok still 0 views on every post.
+- A sim channel's biggest uploads are shape transformations driven by one rule: "Can a Cross Become a Perfect Wheel?" (191K) and "Every Hit
+  Knocks a Corner Off: Is It a Wheel Yet?" (114K); titles are "Can [shape] become [target]?" questions. → 12-09 pm "Wheel Race" (new
+  "shape-erosion" family, our own twist: a RACE): a triangle, a square and a pentagon tumble down three identical neon zigzag courses; every
+  hard crash chips off the corner that hit (sharper corner = bigger chip), so they wear down into wheels; first across the line wins.
+- Kaplamino-style marble runs are loved for the MIX of mechanisms and the sounds, with a "perfect noise at the end". → instead of a 7th
+  "floor/trapdoor gives way" machine, 12-09 am "Dam Cascade" (chain-reaction variation) uses sideways pressure: glass dams bow outwards as
+  the level rises and burst at their limit line; the reservoir floods down into the next one (the waterfall keeps running through burst dams).
+- Learned while building: equal frictionless discs lock into a hex lattice and heap like sand; mixing three radii (±16%) and removing the
+  contact damping makes the balls flow and settle level like water. Rigid polygons stall on zigzag courses wherever they lose their momentum
+  against a wall — a curved elbow (fillet) between the lane wall and the next ramp keeps them rolling; small polygons lose more energy per
+  metre (more corner impacts), so the triangle that rounds off first ends up the slowest. A start gate (shapes resting, gate drops on the
+  beat) shows the clean original shapes in frame 1 and makes the loop work.
