@@ -481,3 +481,27 @@ vidIQ channel stats for @satisfyingphysicssimulation (vidiq.com/youtube-stats/ch
   against a wall — a curved elbow (fillet) between the lane wall and the next ramp keeps them rolling; small polygons lose more energy per
   metre (more corner impacts), so the triangle that rounds off first ends up the slowest. A start gate (shapes resting, gate drops on the
   beat) shows the clean original shapes in frame 1 and makes the loop work.
+
+## 2026-12-09 (evening run) — numbers + research
+Sources: Metricool analytics (brand 8158935); vidIQ channel stats for @satisfyingphysicssimulation
+(vidiq.com/youtube-stats/channel/@satisfyingphysicssimulation/videos/); vidanalyze "Satisfying 2D Sims" (vidanalyze.com/channel/satisfying2dsims);
+Jelle's Marble Runs wiki "Marble League 2023 Event 13: Elimination Race" (jellesmarbleruns.fandom.com/wiki/Marble_League_2023_Event_13:_Elimination_Race).
+- Numbers (IG): Spring Scales crossed 101k views / 951 likes / 51 saves. Beat Press (marble-race, 12-08 am) 2,000 views in ~36 h but 24.6 s avg
+  watch, 27.5% skip — marble races keep the best watch time even when reach is average. Glass Bottoms (plinko) 2,126 / 17.9 s. Flipper Survival
+  stays the worst ever (201 / 6.2 s / 63.5% skip). YouTube analytics frozen at 12-06 again; TikTok still 0 views on every post.
+- The mid-size sim channel uses FIXED title templates with one emoji object swapped in and a payoff promise in brackets: "1 Ball vs. 🧊: Watch
+  the colors transform at 100%!" (80.8k), "Can multiplying balls fill every tight corner of the 🥌?" (66.2k), "Multiplying balls inside a 💰 (Wait
+  for the mosaic wave!)" (43.3k); seasonal tags (#winter, #christmas) on the plain ones. → use an emoji object + "(Wait for …!)" in YouTube titles.
+- A 28k-sub sim channel titles with a COUNT that the video reveals: "It took 357 bumps to turn ice into a snowball" (25.2k), "1 ball, 545 bounces,
+  0 space left". → 12-10 pm "Sticky Tower" (new balance-tower family) asks "how many balls until it tips?" with the live counter as the answer.
+- Classic marble elimination race: the last marble across the line is out each round; a stranded marble closest to the start goes instead;
+  the track grows every 4th round. → keep for a looping-track race (one fixed course, one out per lap, course extends on lap 4/8).
+- 12-10 am "Black Hole Run" (marble-race variation): black holes hover in the open drop fields between ramp sets; every hole eats exactly ONE
+  marble (its disk flares, a blast wave pushes neighbours away, then it collapses), so the leader takes the risk and the pack behind passes cleared
+  space; holes get bigger further down, a giant one waits before the finish.
+- Learned while building: a black hole hovering over a ramp creates a stable well — slow marbles park under it forever (vertical lift needs
+  q > cos θ but the back-pull then beats g·sin θ). Holes in open fields with no ramp within ~250 px can't trap. A pack arrives as one coherent
+  stream, so a growing hole eats marble after marble (cascade); the one-meal rule fixes it and a random search over hole positions/strengths +
+  seed (13 holes, 120 configs) gave 7 outs spread 2→56 s. Sticky tower: first-contact sticking grows sparse coral that shoots up fast; a symmetric
+  sweep never tips (the centre of mass averages out), a nozzle that hunts the PEAK adds positive feedback, so the coral leans and finally tips
+  over its base edge (rigid-body rotation about the pad edge, crash into the side wall).
