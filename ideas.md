@@ -505,3 +505,22 @@ Jelle's Marble Runs wiki "Marble League 2023 Event 13: Elimination Race" (jelles
   seed (13 holes, 120 configs) gave 7 outs spread 2→56 s. Sticky tower: first-contact sticking grows sparse coral that shoots up fast; a symmetric
   sweep never tips (the centre of mass averages out), a nozzle that hunts the PEAK adds positive feedback, so the coral leans and finally tips
   over its base edge (rigid-body rotation about the pad edge, crash into the side wall).
+
+## 2026-12-10 (evening run) — numbers + research
+Sources: Metricool analytics (brand 8158935); vidIQ channel stats for @mikan2d (vidiq.com/youtube-stats/channel/@mikan2d/videos/index.md);
+vidIQ channel stats for @satisfyingphysicssimulation (vidiq.com/youtube-stats/channel/@satisfyingphysicssimulation/videos/).
+- Numbers (IG): Dam Cascade (chain-reaction, 12-09 am) = 9,275 views / 93 likes / 6 saves, 28.1 s avg, 23.8% skip in ~44 h — the 2nd-best
+  start after Spring Scales (now 106k / 1,029 likes / 58 saves). Chain-reaction machines with a visible limit (line, pin, weight) keep winning.
+  Wheel Race (shape-erosion, 12-09 pm) 1,815 / 20.2 s — solid watch time, low reach. YouTube catches up (Beat Press 962, Wrecking Balls 1,086)
+  but YT avg view durations collapsed to 3–12 s in the latest pull. TikTok still 0 views on every post.
+- A 3.1M-sub marble-race channel's biggest recent uploads mix two rules: "Elimination + Proliferation" (4.9M), "The Doubling – Team Elimination
+  Marble Race" (7.7M), "Elimination Soft Marble Race" (10.1M); the all-time hits are "Survival ___ Race" and "The ___ Factory". → a party-game
+  rule everybody already knows is a free hook: 12-11 pm "Musical Chairs" (new family) — 8 balls, 7 seats, the music really stops.
+- The mid-size sim channel's newest winners are AUDIENCE REQUESTS: "Request: Multiplying balls inside a 🍍!" (198k) and "You asked for the 🥥!
+  (Every bounce = 2 balls)" (155k) — comments become the next video. Still pending for us: ask "what should we try next?" in every first comment
+  (doing it) and title the first answered idea "You asked for it: …".
+- Same channel keeps one-rule reveals ("Everytime the ball bounces, the wall grows", "…it scratches off the silver") at 10–28k = mid; the big ones
+  promise a payoff in brackets "(Wait for the mosaic wave!)". → bracket payoff in today's YouTube titles.
+- Physics for 12-11 am "Last Strand" (chain-reaction variation): a rope = a fibre bundle with equal load sharing; with strengths spread 0.3–1.7×
+  the mean, ~40% of the strands snap one by one as the load grows, then the rest go in one avalanche (the classic fibre-bundle model) — a gauge
+  you can SEE (strands fraying, glowing red) and hear (twangs) that speeds up by itself before the break.

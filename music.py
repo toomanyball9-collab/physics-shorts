@@ -173,6 +173,11 @@ def _sfx(kind, rng):
         t1 = tt(1.2); return sum(np.sin(2 * np.pi * f * t1) * np.exp(-t1 * d) for f, d in ((1568, 3), (2349, 4), (3136, 6))) * 0.4
     if kind == "thump":
         t1 = tt(0.4); return np.sin(2 * np.pi * np.cumsum(70 * np.exp(-t1 * 12) + 40) / SR) * np.exp(-t1 * 10)
+    if kind == "snap":       # rope strand snapping: sharp crack + short twang that drops in pitch
+        t1 = tt(0.35); f = 1400 * np.exp(-t1 * 9) + 380
+        tw = (np.sin(2 * np.pi * np.cumsum(f) / SR) + 0.35 * np.sin(2 * np.pi * np.cumsum(2.01 * f) / SR)) * np.exp(-t1 * 14) * 0.55
+        cr = hp(nz(0.35), 2) * np.exp(-t1 * 120) * 0.8
+        return tw + cr
     if kind == "zap":
         t1 = tt(0.18); f = 1800 * np.exp(-t1 * 18) + 200
         return np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * np.exp(-t1 * 22) * 0.3
@@ -294,9 +299,14 @@ class Song:
         return math.ceil(t / self.chord_len - 1e-9) * self.chord_len
 
     # ---- rendering
-    def render(self, path, duration, build=None, peak=0.5):
+    def render(self, path, duration, build=None, peak=0.5, gate=None):
+        """gate: optional function t -> 0..1 that mutes the BED (chords, bass, drums) — e.g. 'the music stops'.
+        Lead notes, sound effects and accents are not gated."""
         n = int((duration + 2.5) * SR)
         L, R = np.zeros(n), np.zeros(n)
+        L0, R0 = L, R
+        if gate is not None:
+            L, R = np.zeros(n), np.zeros(n)
         cache = {}
         rng = self.rng
 
@@ -371,6 +381,13 @@ class Song:
                     if pos in (2, 6): put(np.sign(noise(.1, 30, False)) * np.exp(-np.arange(int(.1 * SR)) / SR * 30), t, .05 * g)
                     put(np.sign(noise(.03, 120)) * np.exp(-np.arange(int(.03 * SR)) / SR * 120), t, .02 * g)
             t += sub; i += 1
+        if gate is not None:
+            ts_ = np.arange(0, n + 441, 441) / SR
+            gk = np.clip(np.array([gate(x) for x in ts_], float), 0, 1)
+            env = np.interp(np.arange(n) / SR, ts_, gk)
+            w_ = int(0.03 * SR); env = np.convolve(env, np.ones(w_) / w_, mode="same")
+            L0 += L * env; R0 += R * env
+            L, R = L0, R0
         # lead
         for tq, mm, pan, vel in self.notes:
             if tq > duration: continue
