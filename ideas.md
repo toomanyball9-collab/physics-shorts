@@ -524,3 +524,26 @@ vidIQ channel stats for @satisfyingphysicssimulation (vidiq.com/youtube-stats/ch
 - Physics for 12-11 am "Last Strand" (chain-reaction variation): a rope = a fibre bundle with equal load sharing; with strengths spread 0.3–1.7×
   the mean, ~40% of the strands snap one by one as the load grows, then the rest go in one avalanche (the classic fibre-bundle model) — a gauge
   you can SEE (strands fraying, glowing red) and hear (twangs) that speeds up by itself before the break.
+
+## 2026-12-11 (evening run) — numbers + research
+Sources: Metricool analytics (brand 8158935); vidIQ channel stats for @satisfyingphysicssimulation
+(vidiq.com/youtube-stats/channel/@satisfyingphysicssimulation/videos/); vidIQ channel stats for @colorsortstudio
+(vidiq.com/youtube-stats/channel/@colorsortstudio/videos/index.md).
+- Numbers (IG): Dam Cascade (chain-reaction, 12-09 am) climbed to 13,909 views / 157 likes / 11 saves, 29.4 s avg, 23.1% skip — now the
+  2nd-best video ever after Spring Scales. Marble races hold 22–25 s avg watch at ~2k reach (Black Hole Run 2,079 / 22.6 s, Beat Press
+  2,055 / 24.7 s). Wheel Race (shape-erosion) 2,379 / 21.8 s. Sticky Tower 240 views after ~10 h. YouTube analytics frozen at 12-09 am again;
+  TikTok still 0 views on every post.
+- The mid-size sim channel's best recent shorts all FILL AN OBJECT and promise the payoff in brackets: "Multiplying balls inside a 🧵 (Wait for
+  the mosaic wave!)" 251,885, "Request: Multiplying balls inside a 🍍!" 198,256, "Can multiplying balls fill every tight corner of the 🔒?"
+  179,443 — but the same templates also land at 10–20k, so the object (emoji) and the payoff matter more than the template.
+- Colour sorting is one of the biggest "satisfying" niches: a bead colour-sort channel gets 150k–1.2M views per upload with one repeated title
+  ("Satisfying Color Sorting Beads"). → 12-12 pm "Colour Sort" (new family "ball-sort"): the classic ball-sort puzzle, but every test tube is
+  a little cannon — it tilts and FIRES its top ball on a real ballistic arc into another tube (only onto its own colour or into an empty
+  tube); sorted tubes light up; ends in a fountain. Comment hook: "how many shots?".
+- 12-12 am "Snowball Run" (marble-race variation): marbles pick up snow from the ramps (the leader rolls over fresh snow and grows fastest),
+  knocks break snow off again, and every section ends with a weighing trapdoor that drops the first snowball too heavy for it, then locks.
+- Learned while building: a scale that weighs the TOTAL load eliminates half the pack at once when marbles bunch (pairs on the plate, followers
+  rolling into the open door), and a door narrower than the biggest snowball wedges it. One-shot trapdoors ("takes one, then locks", like the
+  one-meal black holes) give one out per section by construction. In 2D, size sieves (gaps) wedge balls that are just too big — avoid them.
+  Ball-sort: weighted A* (h = balls above the first colour change) solves 7 colours x 5 in ~35 moves; aim angle from the apex height
+  (tan θ = dx / 4·apex) keeps every arc on screen.
